@@ -23,3 +23,14 @@
 .divine-copy>p:last-child{font:20px "Cormorant Garamond",serif;letter-spacing:.16em;color:#a27a4d;margin-top:28px}
 .story-image img{content-visibility:auto}
 @media(max-width:760px){.divine-blessings{grid-template-columns:1fr;gap:30px;padding:65px 8%}.divine-image-wrap{width:min(78vw,340px)}.divine-image-wrap img{max-height:420px}}
+
+/* Keep the invitation fixed behind the opening screen until it is opened. */
+body.intro-locked{overflow:hidden;height:100svh;overscroll-behavior:none}
+html:has(body.intro-locked){overflow:hidden;overscroll-behavior:none}
+/* Keep the scratch prompt fully inside the widest, central part of the heart. */
+.heart-card{isolation:isolate}
+#scratchCanvas{z-index:1}
+.scratch-cover-label{z-index:2;inset:0;width:100%;padding:0 42px;text-align:center;gap:9px}
+.scratch-cover-label span{display:block;max-width:100%;white-space:nowrap;font-size:clamp(7px,2.15vw,9px);letter-spacing:.12em;line-height:1.4}
+.scratch-cover-label b{display:block;line-height:1}
+.heart-card.revealed .scratch-cover-label{pointer-events:none}
