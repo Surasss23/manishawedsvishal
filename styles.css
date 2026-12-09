@@ -41,3 +41,12 @@ html:has(body.intro-locked){overflow:hidden;overscroll-behavior:none}
 .heart-revealed strong{font-size:clamp(76px,18vw,88px);line-height:.9;margin:0}
 .scratch-month{font-size:11px;letter-spacing:.16em;margin:10px 0 0;white-space:nowrap}
 .scratch-flourish{margin-top:12px;line-height:1}
+
+/* Refined heirloom-paper texture and delicate ornament inside the revealed heart. */
+.heart-card{filter:drop-shadow(0 16px 28px #6c4b7628)}
+.heart-revealed{background:radial-gradient(ellipse at 50% 42%,#fffefa 0%,#fffaf1 48%,#f4e9f3 100%),repeating-linear-gradient(135deg,#ffffff18 0 1px,#b99b6a08 1px 3px)}
+.heart-revealed:before{content:"";display:block;position:absolute;inset:24px 38px 30px;border:1px solid #c7a76e88;border-radius:46% 46% 48% 48%;pointer-events:none;background:radial-gradient(circle at 50% 0%,#d7bb8740 0 2px,transparent 3px),radial-gradient(circle at 0% 50%,#d7bb8740 0 2px,transparent 3px),radial-gradient(circle at 100% 50%,#d7bb8740 0 2px,transparent 3px);opacity:.8}
+.heart-revealed:after{content:"✧  ❀  ✧";position:absolute;top:54px;left:0;right:0;text-align:center;color:#b99bc5;font-size:13px;letter-spacing:10px;opacity:.82;pointer-events:none}
+.heart-revealed strong{position:relative;z-index:1;text-shadow:0 2px 0 #fff,0 5px 16px #79558a24}
+.scratch-month,.scratch-flourish{position:relative;z-index:1}
+.scratch-flourish{color:#b18a57;text-shadow:0 1px 5px #d6bd9255}
