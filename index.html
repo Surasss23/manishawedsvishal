@@ -2,30 +2,34 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#21112f"><meta name="description" content="A royal wedding invitation celebrating Manisha & Vishal — 27–29 January 2027, Hyderabad.">
-  <title>Manisha & Vishal | Wedding Invitation</title>
+  <meta name="theme-color" content="#21112f"><meta name="description" content="A royal wedding invitation celebrating Manisha Weds Vishal — 27–29 January 2027, Hyderabad.">
+  <title>Manisha Weds Vishal | Wedding Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="intro" id="intro" aria-label="Open wedding invitation">
-    <div class="intro-card">
-      <div class="ganesha-mark">ॐ</div><p class="eyebrow">|| Om Ganeshaya Namah ||</p>
-      <p class="eyebrow">|| Om Gauri Shankaraya Namah ||</p>
-      <div class="intro-rule"></div><p class="intro-small">Together with their families</p>
-      <h1>Manisha <span>&</span> Vishal</h1><p class="intro-date">29 · 01 · 2027</p>
-      <button class="open-invite" id="openInvite">Open Invitation <span>↗</span></button>
+    <div class="gate-scene">
+      <div class="gate-arch"></div>
+      <div class="gate-door gate-left"><div class="door-panel"><span class="door-flourish">✧</span><span class="door-script">M</span><span class="door-small">A CELEBRATION OF LOVE</span></div></div>
+      <div class="gate-door gate-right"><div class="door-panel"><span class="door-flourish">✧</span><span class="door-script">V</span><span class="door-small">A LIFETIME TOGETHER</span></div></div>
+      <div class="gate-center">
+        <div class="gate-topline">॥ श्री गणेशाय नमः ॥</div>
+        <div class="gate-seal" id="openInvite" role="button" tabindex="0" aria-label="Break the seal and open the invitation"><span>ॐ</span><small>OPEN</small></div>
+        <p class="seal-hint">TAP THE SEAL TO OPEN</p>
+      </div>
     </div>
+    <div class="intro-caption"><p class="eyebrow">YOU ARE CORDIALLY INVITED TO</p><h1>Manisha <em>Weds</em> Vishal</h1><p>27 — 29 JANUARY 2027 · HYDERABAD</p></div>
     <span class="intro-note">A celebration of love, family & forever</span>
   </div>
 
-  <header class="site-header"><a class="monogram" href="#home">M <i>&</i> V</a><nav><a href="#story">The couple</a><a href="#events">Celebrations</a><a href="#venue">The venue</a></nav><a class="nav-date" href="#events">JAN 27—29, 2027</a></header>
+  <header class="site-header"><a class="monogram" href="#home">M <i>Weds</i> V</a><nav><a href="#story">The couple</a><a href="#events">Celebrations</a><a href="#venue">The venue</a></nav><a class="nav-date" href="#events">JAN 27—29, 2027</a></header>
   <main id="home">
     <section class="hero">
       <div class="hero-wash"></div><div class="hero-content">
         <p class="eyebrow light">A WEDDING CELEBRATION</p><div class="ornament">✦</div>
-        <h1>Manisha <em>&</em><br>Vishal</h1><p class="hero-sub">Two hearts. One beautiful beginning.</p>
+        <h1>Manisha <em>Weds</em><br>Vishal</h1><p class="hero-sub">A beautiful beginning. A lifetime of togetherness.</p>
         <div class="hero-line"></div><p class="hero-date">FRIDAY · 29 JANUARY 2027</p><a class="text-link" href="#invitation">Discover the invitation <span>↓</span></a>
       </div><div class="hero-side">WITH THE BLESSINGS OF OUR FAMILIES</div>
     </section>
@@ -36,9 +40,21 @@
       <p class="eyebrow">WITH JOY IN OUR HEARTS</p>
       <h2 class="script-heading">The beginning of forever</h2>
       <p class="invite-copy">With the blessings of the Almighty and the love of our families, we joyfully invite you to celebrate the wedding of</p>
-      <div class="names-block"><h3>Manisha Pandey</h3><span class="ampersand">&</span><h3>Vishal Mishra</h3></div>
+      <div class="names-block"><h3>Manisha Pandey</h3><span class="ampersand">Weds</span><h3>Vishal Mishra</h3></div>
       <div class="family-grid"><div><span>THE BRIDE</span><p>Daughter of<br><b>Shri Raju Pandey</b><br>& Smt. Pushpa Devi Pandey</p></div><div><span>THE GROOM</span><p>Son of<br><b>Shri Indra Kumar Mishra</b><br>& Smt. Archana Mishra</p></div></div>
       <p class="invite-blessing">Your presence will make our celebration complete.</p>
+    </section>
+
+    <section class="date-reveal section" id="dateReveal">
+      <p class="eyebrow">A LITTLE SURPRISE FOR YOU</p>
+      <h2 class="script-heading">A date to remember</h2>
+      <p class="scratch-instruction">Gently rub the card to reveal the wedding date.</p>
+      <div class="scratch-card" id="scratchCard">
+        <div class="scratch-revealed"><span class="scratch-kicker">THE WEDDING DAY</span><strong>29</strong><span class="scratch-month">JANUARY 2027</span><span class="scratch-place">FRIDAY · HYDERABAD</span><span class="scratch-heart">✦</span></div>
+        <canvas id="scratchCanvas" aria-label="Scratch this card to reveal the wedding date"></canvas>
+        <div class="scratch-cover-label">✧ SCRATCH TO REVEAL ✧</div>
+      </div>
+      <p class="scratch-footnote" id="scratchHint">Use your finger on mobile or mouse on desktop.</p>
     </section>
 
     <section class="countdown-band"><p class="eyebrow light">COUNTING DOWN TO FOREVER</p><div class="countdown" id="countdown"><div><strong id="days">—</strong><span>DAYS</span></div><i>:</i><div><strong id="hours">—</strong><span>HOURS</span></div><i>:</i><div><strong id="minutes">—</strong><span>MINUTES</span></div><i>:</i><div><strong id="seconds">—</strong><span>SECONDS</span></div></div></section>
@@ -55,8 +71,8 @@
 
     <section class="venue section" id="venue"><div class="venue-copy"><p class="eyebrow light">CELEBRATE WITH US</p><h2 class="script-heading">The place where<br>memories are made.</h2><h3>Rustic Vogue Resort</h3><p>Keesara, Shamirpet–Keesara Road,<br>Medchal–Malkajgiri, Telangana 501301</p><a class="map-button" target="_blank" rel="noreferrer" href="https://www.google.com/maps/search/?api=1&query=Rustic+Vogue+Resort+Keesara+Shamirpet+Keesara+Road+Medchal+Malkajgiri+Telangana+501301">Open in Google Maps ↗</a></div><div class="map-frame"><iframe title="Map showing Rustic Vogue Resort, Keesara" src="https://maps.google.com/maps?q=Rustic%20Vogue%20Resort%20Keesara%20Telangana&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
 
-    <section class="closing section"><div class="closing-flower">✦</div><p class="eyebrow">YOUR PRESENCE IS OUR PRESENT</p><h2 class="script-heading">We can't wait to<br>celebrate with you.</h2><p class="closing-hindi">मेरी दीदी की शादी में ज़रूर ज़रूर आना!</p><p class="little-ones">Aaru (Shaarvi) · Rudru · Divyam</p><div class="closing-names">Manisha <span>&</span> Vishal</div><p class="closing-date">29 JANUARY 2027 · HYDERABAD</p><a class="back-top" href="#home">BACK TO TOP ↑</a></section>
+    <section class="closing section"><div class="closing-flower">✦</div><p class="eyebrow">YOUR PRESENCE IS OUR PRESENT</p><h2 class="script-heading">We can't wait to<br>celebrate with you.</h2><p class="closing-hindi">मेरी दीदी की शादी में ज़रूर ज़रूर आना!</p><p class="little-ones">Aaru (Shaarvi) · Rudru · Divyam</p><div class="closing-names">Manisha <span>Weds</span> Vishal</div><p class="closing-date">29 JANUARY 2027 · HYDERABAD</p><a class="back-top" href="#home">BACK TO TOP ↑</a></section>
   </main>
-  <footer>MADE WITH LOVE FOR MANISHA & VISHAL <span>✦</span> 2027</footer>
+  <footer>MADE WITH LOVE FOR MANISHA WEDS VISHAL <span>✦</span> 2027</footer>
   <script src="script.js"></script>
 </body></html>
