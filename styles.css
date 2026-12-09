@@ -34,3 +34,10 @@ html:has(body.intro-locked){overflow:hidden;overscroll-behavior:none}
 .scratch-cover-label span{display:block;max-width:100%;white-space:nowrap;font-size:clamp(7px,2.15vw,9px);letter-spacing:.12em;line-height:1.4}
 .scratch-cover-label b{display:block;line-height:1}
 .heart-card.revealed .scratch-cover-label{pointer-events:none}
+
+/* Centre the revealed date safely within the heart's widest area. */
+.heart-revealed{padding:18px 48px 22px;justify-content:center;gap:0}
+.heart-revealed:before{display:none}
+.heart-revealed strong{font-size:clamp(76px,18vw,88px);line-height:.9;margin:0}
+.scratch-month{font-size:11px;letter-spacing:.16em;margin:10px 0 0;white-space:nowrap}
+.scratch-flourish{margin-top:12px;line-height:1}
