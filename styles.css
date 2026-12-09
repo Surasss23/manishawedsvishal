@@ -175,3 +175,11 @@ html:has(body.intro-locked){overflow:hidden;overscroll-behavior:none}
  .invite-core{width:72px;height:72px}
 }
 @media(prefers-reduced-motion:reduce){.intro-atmosphere span{animation:none!important}}
+
+
+/* Compact footer credit and Instagram link. */
+.site-credit{display:flex;align-items:center;justify-content:center;gap:9px;flex-wrap:wrap;padding:13px 16px;font-size:7px;letter-spacing:.12em;line-height:1.5;color:#cbbbd0}
+.site-credit .credit-copy{font-size:7px;letter-spacing:.12em}
+.site-credit a{font-size:8px;letter-spacing:.04em;color:#e0c18a;text-decoration:none;border-bottom:1px solid #e0c18a66;padding-bottom:1px;transition:color .2s ease,border-color .2s ease}
+.site-credit a:hover{color:#fff0d1;border-color:#fff0d1}
+@media(max-width:480px){.site-credit{gap:6px;padding:11px 12px}.site-credit .credit-copy{font-size:6px}.site-credit a{font-size:7px}}
