@@ -1,10 +1,12 @@
 const intro=document.getElementById('intro'),openButton=document.getElementById('openInvite');
+// Always start at the top and prevent the page behind the intro from scrolling.
+const root=document.documentElement;root.style.scrollBehavior='auto';window.scrollTo(0,0);root.style.scrollBehavior='';document.body.classList.add('intro-locked');
 const audio=document.getElementById('weddingMusic'),musicToggle=document.getElementById('musicToggle'),musicLabel=document.getElementById('musicLabel');
 audio.volume=.18;
 function syncMusic(){const playing=!audio.paused;musicToggle.classList.toggle('playing',playing);musicLabel.textContent=playing?'MUSIC ON':'PLAY MUSIC';musicToggle.setAttribute('aria-label',playing?'Pause wedding music':'Play wedding music');}
 async function startMusic(){try{await audio.play();}catch(e){/* Browser may require another tap; the music control remains available. */}syncMusic();}
 musicToggle.addEventListener('click',async()=>{if(audio.paused){await startMusic();}else{audio.pause();syncMusic();}});
-openButton.addEventListener('click',()=>{intro.classList.add('opening');startMusic();window.setTimeout(()=>intro.classList.add('hidden'),900);window.setTimeout(()=>intro.remove(),2300);});
+openButton.addEventListener('click',()=>{root.style.scrollBehavior='auto';window.scrollTo({top:0,left:0,behavior:'instant'});document.body.classList.remove('intro-locked');intro.classList.add('opening');startMusic();window.setTimeout(()=>{intro.classList.add('hidden');root.style.scrollBehavior='';},900);window.setTimeout(()=>intro.remove(),2300);});
 const target=new Date('2027-01-29T19:00:00+05:30').getTime();
 function updateCountdown(){const diff=Math.max(0,target-Date.now()),units={days:86400000,hours:3600000,minutes:60000,seconds:1000};let rem=diff;for(const [id,size] of Object.entries(units)){const el=document.getElementById(id);if(el){el.textContent=String(Math.floor(rem/size)).padStart(2,'0');rem%=size;}}}
 updateCountdown();setInterval(updateCountdown,1000);
